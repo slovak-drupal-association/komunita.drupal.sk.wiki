@@ -3,7 +3,7 @@
 * title
 * body
 * published
-* <link> author
+* `<link>` author
 * attachments
 
 Related: author
